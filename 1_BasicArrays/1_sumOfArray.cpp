@@ -1,5 +1,5 @@
 /*
-Question : Sum of Array Elements
+Question 1 : Sum of Array Elements
 Given an array arr of size n, the task is to find the sum of all the elements in the array.
 
 Example
